@@ -2,7 +2,7 @@
 
 - **Sinh viên thực hiện:** Trần Văn Tường — `23110170`
 - **GitHub Repository:** https://github.com/Tuong2608/23110170-trung-tam-tin-hoc-backend
-- **Backend URL (Render):** *(Sẽ cập nhật sau khi triển khai trên Render)*
+- **Backend URL (Render):** https://trung-tam-tin-hoc-backend.onrender.com
 
 ## Danh sách API Endpoints
 
